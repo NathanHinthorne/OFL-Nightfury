@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="-250" y="560" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-312" y="785" type="line"/>
+      <point x="-293" y="786" type="line"/>
+      <point x="-264" y="750" type="line"/>
+      <point x="-232" y="718" type="line"/>
+      <point x="-203" y="683" type="line"/>
+      <point x="-182" y="711" type="line"/>
+      <point x="-161" y="740" type="line"/>
+      <point x="-144" y="743" type="line"/>
+      <point x="-96" y="708" type="line"/>
+      <point x="-93" y="691" type="line"/>
+      <point x="-123" y="646" type="line"/>
+      <point x="-157" y="605" type="line"/>
+      <point x="-188" y="561" type="line"/>
+      <point x="-207" y="560" type="line"/>
+      <point x="-238" y="594" type="line"/>
+      <point x="-267" y="629" type="line"/>
+      <point x="-297" y="663" type="line"/>
+      <point x="-320" y="636" type="line"/>
+      <point x="-339" y="606" type="line"/>
+      <point x="-356" y="603" type="line"/>
+      <point x="-404" y="638" type="line"/>
+      <point x="-407" y="655" type="line"/>
+      <point x="-376" y="699" type="line"/>
+      <point x="-342" y="740" type="line"/>
+    </contour>
+  </outline>
+</glyph>

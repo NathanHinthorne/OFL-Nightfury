@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="759"/>
+  <unicode hex="2122"/>
+  <outline>
+    <component base="T" xScale="0.52" yScale="0.52" xOffset="24" yOffset="384"/>
+    <component base="M" xScale="0.52" yScale="0.52" xOffset="347" yOffset="384"/>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn CAT;
+
+@CaronAltBases = [d l t L];
+
+feature locl {
+    script latn;
+    language CAT;
+    sub periodcentered by periodcentered.loclCAT;
+} locl;
+
+feature calt {
+    sub @CaronAltBases caroncomb' by caroncomb.alt;
+} calt;
+
+feature case {
+    sub periodcentered.loclCAT by periodcentered.loclCAT.case;
+} case;
