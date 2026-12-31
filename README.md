@@ -4,8 +4,7 @@
 
 [![Build](https://github.com/NathanHinthorne/OFL-Nightfury/actions/workflows/build.yaml/badge.svg)](https://github.com/NathanHinthorne/OFL-Nightfury/actions/workflows/build.yaml)
 
-Nightfury brings a rough, hand-drawn character to rune-inspired lettering. The
-current release contains one static Regular style.
+![font-sample](documentation/font-sample.png)
 
 ## Download
 
